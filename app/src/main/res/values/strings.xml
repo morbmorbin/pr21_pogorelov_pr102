@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">pr21</string>
+    <string name="name">Имя</string>
+    <string name="year">Год</string>
+    <string name="add">Добавить</string>
+    <string name="name1">Удалить</string>
+    <string name="name2">Имя</string>
+</resources>
